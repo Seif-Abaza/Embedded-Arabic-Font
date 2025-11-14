@@ -1,0 +1,1546 @@
+Archive member included because of file (symbol)
+
+./lib/libc.a(memcpy.o)        ././WPGHFNT.o (memcpy)
+./lib/libc.a(memset.o)        ././WPGHFNT.o (memset)
+./lib/libc.a(strlen.o)        ././btlib/bt_driver/sfont.o (strlen)
+./lib/libc.a(strncpy.o)       ././btlib/lib/lcdlib.o (strncpy)
+./lib/libc.a(atoi.o)          ././btlib/lib/rtclib.o (atoi)
+./lib/libe.a(_divdf3.o)       ././btlib/lib/frmwri.o (__divdf3)
+./lib/libe.a(_muldf3.o)       ././btlib/lib/frmwri.o (__muldf3)
+./lib/libe.a(_adddf3.o)       ././btlib/lib/frmwri.o (__subdf3)
+./lib/libe.a(_fixdfsi.o)      ././btlib/lib/frmwri.o (__fixdfsi)
+./lib/libe.a(_floatsidf.o)    ././btlib/lib/frmwri.o (__floatsidf)
+./lib/libe.a(_floatsisf.o)    ././sfont_t.o (__floatsisf)
+./lib/libe.a(_extendsfdf2.o)  ././sfont_t.o (__extendsfdf2)
+./lib/libe.a(_divsf3.o)       ././sfont_t.o (__divsf3)
+./lib/libe.a(_nedf2.o)        ././btlib/lib/frmwri.o (__nedf2)
+./lib/libe.a(_gedf2.o)        ././btlib/lib/frmwri.o (__gedf2)
+./lib/libe.a(_ltdf2.o)        ././btlib/lib/frmwri.o (__ltdf2)
+./lib/libe.a(_ledf2.o)        ././btlib/lib/frmwri.o (__ledf2)
+./lib/libe.a(_orderdf2.o)     ./lib/libe.a(_nedf2.o) (__orderdf2)
+
+Allocating common symbols
+Common symbol       size              file
+
+ucKeyCnt            0x1               ././btlib/lib/keylib.o
+pScrImg             0x4               ././main.o
+yScr                0x4               ././main.o
+errno               0x4               ././btlib/lib/libc.o
+EXTFONTBUF          0x80              ././btlib/bt_driver/sfont.o
+RxStream            0x800             ././main.o
+TxStream            0x800             ././main.o
+xScr                0x4               ././main.o
+iScrHeight          0x4               ././main.o
+S_EvenOdd           0x4               ././main.o
+tScr                0x4               ././main.o
+LcdDispBuf          0x400             ././btlib/bt_driver/sfont.o
+iScrWidth           0x4               ././main.o
+ScrProcess          0x4               ././main.o
+GraphicBuf          0x400             ././btlib/bt_driver/sfont.o
+KJOHAP              0x4               ././WPGHFNT.o
+cstsfg              0x4               ././sfont_t.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+flash            0x0000000040000000 0x0000000000800000 xrw
+sram             0x0000000050000000 0x0000000000200000 xrw
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+
+.com.vect.r     0x0000000040000000      0x630
+ *(.cstartup)
+ .cstartup      0x0000000040000000      0x630 ././btlib/bt_driver/cstartup.o
+                0x0000000040000590                SEARCH_REFTABLE
+                0x0000000040000000                int_vector
+                0x0000000040000240                ASMSTART
+
+.usr.text       0x0000000040000630    0x34c28
+                0x0000000040000630                _stext = .
+                0x0000000040000630                _ftext = .
+ *(.lib.prog)
+ .lib.prog      0x0000000040000630     0xc18c ././btlib/bt_driver/btutils.o
+                0x000000004000bd70                GET_1M_TIMER
+                0x0000000040006f3c                CARD_DISABLE
+                0x000000004000c388                LCDCONT_SEXIST
+                0x000000004000be94                CL_RESET
+                0x000000004000a798                SENSOR_CAUSE1
+                0x00000000400013a4                icorpld
+                0x0000000040008624                RTC_CLK_WRITE
+                0x0000000040001508                MMAKEDLD
+                0x0000000040009fd4                READ_POWER_SAVING_STATUS
+                0x000000004000a8d0                CHK_VERNUM
+                0x000000004000bb94                TASK_STOP
+                0x0000000040000dbc                LCDON
+                0x000000004000c338                CHECK_CL_INT
+                0x00000000400099fc                NMI_VSR
+                0x000000004000140c                PAGELD
+                0x0000000040009d00                SENSOR_SET_CONFIG
+                0x0000000040009170                SELECT_APPLICATION
+                0x0000000040006758                INIT_CR
+                0x00000000400013d0                CORPLD
+                0x00000000400098b0                GET_TRUE_RANDOM_NUMBER
+                0x00000000400088e8                FLASH_RAM_PROGRAM
+                0x000000004000c568                UART23_POWERON
+                0x0000000040009f24                SET_TX_TIME_INTERVAL
+                0x000000004000aa50                GET_FONTDATA
+                0x0000000040001338                COLUMND
+                0x0000000040009498                FLASH_SECTOR_ERASE
+                0x000000004000a728                SENSOR_CAUSE
+                0x000000004000bfdc                ReadRawRC
+                0x000000004000c0c8                SET_SPI_CONFIG
+                0x00000000400070ec                LCD_RESET
+                0x0000000040009860                BACK_OFF
+                0x0000000040000e64                LCDEXTRA_AREA
+                0x0000000040007220                KEYS_TYPE
+                0x0000000040009208                SAVE_BOOT_APPLICATION
+                0x00000000400015ec                GRADATA_LOAD
+                0x0000000040000fb0                RS232_SETUP
+                0x0000000040000a70                INITLCD
+                0x000000004000c408                LED_DISPLAY
+                0x000000004000c1b8                CL_CARD_ENABLE
+                0x0000000040001184                PAPER_READ
+                0x000000004000bd18                SET_TASK_STACK_SIZE
+                0x0000000040009c24                FOR_PROMPT
+                0x000000004000c784                UART3_RESETOUT
+                0x000000004000bef8                WriteRawRC
+                0x00000000400014d8                MAKEDLD
+                0x00000000400071fc                ENTER_RESET
+                0x000000004000a984                GET_HWDATA
+                0x000000004000c30c                SET_CONTACTLESS_INTERFACE
+                0x00000000400063d8                KEYDECODER
+                0x000000004000a318                POWER_ICON_DISPLAY
+                0x0000000040008df0                WRITE_APP_PROGRAM
+                0x000000004000bddc                SET_MULTITASKING_USAGE
+                0x000000004000bd84                SET_TASK_PRIORITY_MODE
+                0x0000000040001164                RS232_DATA_READ
+                0x0000000040001718                GRA64LD
+                0x0000000040000fec                RS232_ENABLE
+                0x00000000400014a8                MAKEDI0
+                0x000000004000b030                VARINIT
+                0x0000000040001028                RS232_TX_STATUS
+                0x000000004000a084                CONTROL_POWER_SAVING_STATUS
+                0x000000004000a818                SIM_SELECT
+                0x000000004000b360                UART1_POWERDOWN
+                0x0000000040009ba8                DLY10MS
+                0x000000004000c278                CL_CARD_DISABLE
+                0x000000004000b2e8                RS232_POWERON
+                0x0000000040007054                MODEM_RESET
+                0x000000004000967c                BEEP_TONE
+                0x0000000040006334                GET_KEYDATA
+                0x0000000040007174                SCC_RESET
+                0x000000004000bc18                SET_TASK_CHANGE_TIME
+                0x000000004000b3a0                MEMSIM
+                0x000000004000b924                TASK_START
+                0x000000004000b8a8                POWER_OFF
+                0x000000004000aaa0                PRINTER_OFF
+                0x0000000040000df0                LCDOFF
+                0x00000000400097e4                BACK_ON
+                0x00000000400095b4                USIP_REG_READ
+                0x000000004000abe8                SYSINIT
+                0x000000004000c5f4                UART2_RESETOUT
+                0x0000000040001878                FNTLD
+                0x00000000400014c0                MAKEDI1
+                0x0000000040008298                RTC_CLK_READ
+                0x0000000040009290                FLASH_WRITE
+                0x0000000040006e0c                CARD_ENABLE
+                0x0000000040000870                INIT_SYSTEM
+                0x00000000400098a0                BACK_ONOFF
+                0x0000000040007278                CARD_READ
+                0x0000000040006fd4                TRACK_SETUP
+                0x000000004000b324                UART1_POWERON
+                0x000000004000b464                ENTER_STANDBY
+                0x0000000040009e60                DELAY_US
+                0x0000000040009978                ENTER_AFTER_KEYLOAD
+                0x0000000040001144                RS232_RX_COUNT_DEC
+                0x0000000040009618                USIP_REG_WRITE
+                0x0000000040008ec0                FIND_APPLICATION
+                0x0000000040000630                utils_function
+                0x0000000040001260                LCD_CONT
+ .lib.prog      0x000000004000c7bc     0x718c ././btlib/bt_driver/asmutil.o
+                0x00000000400122b4                CheckCrc16
+                0x000000004000e18c                ICON_CLOCK_DISPLAY
+                0x000000004000c7bc                CHECK_RFCTS
+                0x0000000040012cd4                BT_flash_write
+                0x00000000400115cc                FIND_APP
+                0x0000000040010448                WRCOM0
+                0x0000000040010aa4                EDITINS
+                0x000000004000c7c8                DTR_HIGH
+                0x000000004000d5c0                DISPLAY_BCLEAR
+                0x000000004000f558                PINPAD_SEL
+                0x000000004000cabc                ONLINE_READ
+                0x000000004000e798                ADV_DISPLAY
+                0x000000004000f590                SET_SERIAL_COMBO
+                0x0000000040011fe0                InitCrc16A
+                0x000000004000cb44                SET_BUFFER_SIZE_8K
+                0x0000000040013400                RAM_Program_Init
+                0x00000000400107d0                READ_COM1
+                0x000000004000c878                RS232BAUD
+                0x000000004000cec8                SET_VERSION_NUMBER
+                0x000000004000da80                STR_DISPLAY
+                0x000000004000c85c                MODEM_PARITY
+                0x000000004000e1e8                CHECK_LCD_TYPE
+                0x000000004000e880                USE_PRTFONT
+                0x000000004000d03c                L4_SUB
+                0x000000004000e258                GRA_LOAD
+                0x0000000040011d68                CheckProgCrc16
+                0x000000004000d3f4                DSPFHAN
+                0x000000004000f570                RFCARD_SEL
+                0x000000004000f62c                UARTRXCOUNT
+                0x0000000040010b0c                EDIT_CURSOR_INC
+                0x000000004000c830                COM3RXCOUNT
+                0x0000000040010bcc                EDIT_CURSOR_DEC
+                0x0000000040011890                SYNC_MODE
+                0x000000004000ffd4                WRCOM3
+                0x0000000040010e28                EDIT_INIT
+                0x0000000040010d08                EDIT_DISPLAY
+                0x000000004000cf04                BUZZOFF
+                0x000000004000ed80                DISPOS
+                0x000000004000f5c0                SC_RESET
+                0x000000004000ecf8                LCDCNOR
+                0x0000000040010d00                GET_SP
+                0x000000004000d480                DSPFENG
+                0x000000004000ec1c                BINVERT
+                0x00000000400138c4                GET_X_Y_Z
+                0x000000004000c7d8                COM1RXCOUNT
+                0x000000004000d6b8                LCD_CLEAR
+                0x000000004000fec8                GEMRXCOUNT
+                0x000000004000cbc8                KEYSCAN
+                0x000000004000e248                GRAMOVE_OFF
+                0x000000004000caf8                MAKEONLINE
+                0x000000004000c88c                READ_RS232_STATUS
+                0x000000004000c968                COM1_POINT_INIT
+                0x0000000040012698                flash_memcmp
+                0x000000004000c9d8                COM3_POINT_INIT
+                0x0000000040012804                BT_flash_init
+                0x0000000040012924                BT_flash_shutdown
+                0x000000004000dee8                ICONCSS
+                0x000000004000f5f8                UART_FLOW_CONTROL_MODE
+                0x00000000400117f8                ENTER_REBOOT
+                0x000000004000f5b8                ASYNC_SEL
+                0x000000004000f568                SCARD_SEL
+                0x000000004000f634                READ_UART
+                0x000000004000e910                USE_PRTFONT_2B
+                0x0000000040010c90                SAVE_CURSORE
+                0x000000004000c804                COM2RXCOUNT
+                0x000000004000e220                GRAMOVE_ON
+                0x00000000400107f8                RDCOM0
+                0x000000004000e450                _GRA_SCROLL
+                0x000000004000f5a0                CONNECT_PC_TO_PINPAD
+                0x000000004000f5c8                _COMM_RESET
+                0x0000000040011870                MODEM_START
+                0x000000004001058c                WRITE_COM0
+                0x000000004000f81c                WRGEM
+                0x000000004000e148                CLEAR_ICON_CLOCK
+                0x000000004000e634                ASC2HEX
+                0x000000004000eeb4                LCDBOX_OFF
+                0x000000004000d0d0                LCDDISP
+                0x000000004000fefc                BDeltaMS
+                0x0000000040011878                MODEM_STOP
+                0x000000004000cb3c                LEDOFFS
+                0x000000004000f53c                MODEM_SEL
+                0x000000004000f760                GEMRXGET
+                0x00000000400118a0                MODEM_SERVICE
+                0x00000000400105c4                RDCOM3
+                0x000000004000f64c                UART_ENABLE
+                0x000000004000f534                RS232_SEL
+                0x000000004000c868                UART_SETUP
+                0x000000004000dd3c                SEGLD
+                0x000000004000e958                LCDCURD
+                0x000000004000f614                UART_ENABLE_ASM
+                0x000000004000e6bc                HEX2ASC
+                0x000000004000c930                COM0_POINT_INIT
+                0x000000004000f5e8                RTS_SET
+                0x0000000040010118                WRITE_COM3
+                0x000000004000cb14                MAKEOFFLINE
+                0x000000004000d958                LCD_DISPLAY
+                0x000000004000cfb8                STR_SUB
+                0x0000000040011a18                INFO_DISPLAY
+                0x000000004000c7d0                DTR_LOW
+                0x000000004000ca10                UART_POINT_INIT
+                0x000000004000f758                GEMTX_ENABLE
+                0x0000000040010150                WRCOM2
+                0x000000004000c8c8                PIN_TX_ENABLE
+                0x0000000040012a2c                BT_flash_erase
+                0x000000004000db7c                FONT_LOAD
+                0x0000000040012d64                BT_flash_unprotect
+                0x000000004000f578                AUX_SEL
+                0x000000004000ef08                LCDBLK_OFF
+                0x000000004000fef4                RDGEM
+                0x000000004000c9a0                COM2_POINT_INIT
+                0x000000004000ebb0                BINVERT_COM
+                0x000000004000f63c                WRITE_UART
+                0x000000004000edfc                GETDPOS
+                0x000000004000dd78                ICON_DISPLAY
+                0x000000004000cf5c                GET_CURSORP
+                0x0000000040011880                MODEM_BLIND
+                0x000000004000c8fc                PIN_DISABLE
+                0x000000004000f5a8                DISCONNECT_PC_TO_PINPAD
+                0x000000004000f6b4                GEMRXPOINT_INIT
+                0x0000000040010410                WRITE_COM1
+                0x000000004000f5b0                SYNC_SEL
+                0x000000004001073c                RDCOM1
+                0x000000004000cb34                LEDONS
+                0x000000004000c894                PIN_RX_ENABLE
+                0x0000000040011560                BIOS_WRITE
+                0x0000000040011b74                nmi_display_routine
+                0x000000004000cab4                HEAD_CENTER
+                0x000000004000f54c                SELCOM
+                0x000000004000d864                CHAR_DISPLAY
+                0x000000004000e8c8                USE_LCDFONT_2B
+                0x000000004000f5d8                DTR_SET
+                0x0000000040010d60                NUMENG_DISPLAY
+                0x000000004000d59c                ALLDISP
+                0x00000000400118ac                LCDprintf
+                0x000000004001170c                FINDEXIST_STRING
+                0x000000004000ceec                SET_PRINTER_CURRENT_LIMIT
+                0x0000000040011570                ERASE_BOOT
+                0x0000000040010680                RDCOM2
+                0x0000000040010658                READ_COM3
+                0x000000004000f560                SERIAL2_SEL
+                0x000000004000cf34                LCD_ON
+                0x0000000040012540                DELETE_APPLICATION
+                0x000000004000d7f8                DISPLAY_LINE
+                0x000000004001088c                READ_COM0
+                0x000000004000f0d0                LCDBOX_DISPLAY
+                0x000000004000e5f8                ASC2HES
+                0x0000000040010714                READ_COM2
+                0x00000000400110a0                TEXT_EDIT
+                0x0000000040012610                flash_memcpy
+                0x000000004000ca48                PIN_ENTRY_PROCESS
+                0x0000000040011554                SAVE_BOOT
+                0x000000004000ced4                SAVE_PRINT_KEY
+                0x0000000040011868                SYSTEM_DOWNLOAD
+                0x0000000040010294                WRITE_COM2
+                0x00000000400102cc                WRCOM1
+                0x000000004001166c                FINDAPP_STRING
+                0x000000004000ef48                LCDBLK_ON
+                0x000000004000f414                LCD_BLINKING
+                0x000000004000f580                SET_SERIAL_OUTPUT
+                0x000000004000e838                USE_LCDFONT
+                0x0000000040012940                BT_flash_get_info
+                0x0000000040010cd8                SAVE_SPACE
+                0x000000004000f6d4                BCD2ASC
+                0x00000000400108b4                LCDBLKOFF
+                0x000000004000f544                HI_SEL
+                0x000000004000df7c                ICONCKM
+                0x000000004000cb58                KBUFFER_SAVE
+                0x000000004000f664                GEMRXPOINT_RESET
+                0x000000004000ee30                GET_DISP_POSITION
+                0x00000000400117e8                WEARCHAPP
+                0x00000000400108ec                LCDBLKON
+                0x00000000400136fc                XXX_YYY_ZZZ
+                0x000000004000d8ac                CHAR_DISPLAYC
+                0x000000004000f5d0                RESET_UART
+                0x000000004001239c                GET_APPLICATION_NAME
+ .lib.prog      0x0000000040013948     0x29fc ././btlib/bt_driver/prtutil.o
+                0x00000000400139e8                ENABLE_PRINTER_PROTECTION
+                0x0000000040013974                SET_FORMFEED
+                0x0000000040013958                SEEK_NO_PAPER
+                0x0000000040014454                GET_CHAR_ADDRESS
+                0x0000000040014520                PcopyToDotNormalE
+                0x0000000040014000                PRINTER_WORKING
+                0x0000000040014288                HEAD_SEEK
+                0x00000000400139f8                DISABLE_PRINTER_PROTECTION
+                0x0000000040013bd8                PRINTING_SUB
+                0x0000000040013abc                SET_PRINTING_PREFERENCE
+                0x0000000040015508                LINE_PRINT
+                0x0000000040013a0c                PRINT_FROM_FIRST
+                0x0000000040013cb0                PRINTING_SVC
+                0x0000000040014300                NOPRT_CHK
+                0x00000000400139a8                SET_LINESPACE
+                0x0000000040013948                BLINKING_OFF
+                0x00000000400144ac                GET_PRT_CHINA
+                0x0000000040013b64                EBUFFER_SAVE
+                0x0000000040013ef4                UNDER_PAGE_CHECK
+                0x0000000040014f70                PcopyToDotDoubleH
+                0x00000000400146fc                PcopyToDotDoubleE
+                0x00000000400142b4                PAPER_SEEK
+                0x0000000040013b48                AFTERERROR
+                0x0000000040013af8                ASSIGN_GRAPHICS
+                0x00000000400142e0                USE_DWFONT
+                0x0000000040013950                SET_PAPER_FEED
+                0x0000000040014c58                PcopyToDotNormalH
+                0x00000000400139d0                SET_PRINT_MODE
+ *(.lib.text)
+ .lib.text      0x0000000040016344      0x654 ././btlib/bt_driver/asmutil.o
+                0x000000004001684c                REF_STRING
+                0x000000004001651c                CODEZ8
+                0x0000000040016748                NDISPPT
+                0x000000004001676c                INFO_DISPMSG
+                0x00000000400165b8                ASCIIT2
+                0x00000000400167f4                NMI_DISPMSG
+                0x0000000040016850                REF_STRS
+                0x00000000400165e8                EXIST_STRING
+                0x0000000040016518                CODEZ2
+                0x00000000400165e0                APP_STRING
+                0x0000000040016838                BITEL_VERMSG
+                0x000000004001653c                CODE72
+                0x00000000400163ac                LINEOFT
+                0x0000000040016498                TONE_TIME
+                0x000000004001654c                RAMENDADDR
+                0x000000004001652c                CODE62
+                0x00000000400165f8                FLYTEXT
+                0x00000000400164d8                TONE_DATA
+                0x0000000040016588                NUMBERT
+                0x0000000040016534                CODE11
+                0x0000000040016594                ASCIIT
+                0x00000000400166b8                ICONCLKD
+                0x00000000400165e4                BOOT_STRING
+                0x0000000040016584                RAMKEEPDATA
+                0x0000000040016344                MEMSZIELIMIT_TABLE
+                0x000000004001635c                ODDTBL
+                0x0000000040016738                BCD2ASC_TABLE
+                0x000000004001636c                T1ODDTBL
+                0x0000000040016618                ICONDATA
+                0x0000000040016524                CODEZ62
+                0x00000000400163d0                TONE_FREQ
+                0x0000000040016520                CODE08
+                0x00000000400163cc                RTCAMPM
+                0x000000004001656c                ROMMAXSIZE
+                0x0000000040016544                CODEZ1
+                0x000000004001655c                RAMSPADDR
+                0x00000000400163bc                RTCWTBL
+                0x00000000400166b0                ICONCLKP
+                0x00000000400163b0                BATTERYLEVEL
+                0x00000000400163b4                CLKVTBL
+                0x00000000400165dc                ONFLY_STRING
+ .lib.text      0x0000000040016998      0x618 ././btlib/bt_driver/prtutil.o
+                0x0000000040016c2c                TEMP_TBL
+                0x0000000040016ab4                INTTIMES_TBL
+                0x0000000040016f94                LFSTEP
+                0x0000000040016efc                GRASTB_TBL
+                0x0000000040016f50                PRTPREF_TBL
+                0x0000000040016cbc                STBCNT_TBL
+                0x0000000040016f48                STBSIG4_TBLN
+                0x0000000040016f3c                STBSIG1_TBLN
+                0x0000000040016f9c                CHAR_TABLE
+                0x0000000040016a98                INTTIME_TBL
+                0x0000000040016dbc                GRADENS_TBL
+                0x0000000040016f70                GRASPOS_TBL
+                0x0000000040016b64                INTTIMEL_TBL
+                0x0000000040016998                DOT2BIT
+                0x0000000040016ebc                GRAOFFS_TBL
+                0x0000000040016c14                INTTIME_ACC
+                0x0000000040016f44                STBSIG3_TBLN
+                0x0000000040016f40                STBSIG2_TBLN
+ .lib.text      0x0000000040016fb0     0x3000 ././btlib/bt_driver/prtfont.o
+                0x0000000040016fb0                PRTFENG
+ hal*(.text .rodata*)
+ emv*(.text .rodata*)
+ at83*(.text .rodata*)
+ sc_at83*(.text .rodata*)
+ *(.reftable)
+ .reftable      0x0000000040019fb0       0x54 ././RefTable.o
+                0x0000000040019fb0                REFTABLE
+ *(.text)
+ .text          0x000000004001a004      0x420 ././WPGHFNT.o
+                0x000000004001a10c                WPGetHanImg
+                0x000000004001a004                WPMemCopy
+                0x000000004001a08c                WPMemOr
+                0x000000004001a044                WPMemSet
+ .text          0x000000004001a424     0x106c ././main.o
+                0x000000004001a5cc                ScrollTask
+                0x000000004001a5a0                ScrollStart
+                0x000000004001a424                main
+                0x000000004001b484                CryptoKeyLoad
+                0x000000004001a5bc                ScrollStop
+ .text          0x000000004001b490     0x1074 ././sfont_t.o
+                0x000000004001b490                MakeTestData
+                0x000000004001be7c                InitFontData
+                0x000000004001c048                InitMenu
+                0x000000004001c284                KeyTask
+                0x000000004001c484                smain
+                0x000000004001b504                TestFont
+ .text          0x000000004001c504     0x39cc ././btlib/bt_driver/sfont.o
+                0x000000004001e2b4                GetTextPosA
+                0x000000004001c86c                InitFontInfo
+                0x000000004001f104                lcd_printf
+                0x000000004001d548                GetBitmap
+                0x000000004001e358                GetTextMetricsA
+                0x000000004001f2b4                GetPixel
+                0x000000004001c9a8                ClrScr
+                0x000000004001f5a0                DrawRectA
+                0x000000004001f160                lcd_printfA
+                0x000000004001fc38                DrawTextA
+                0x000000004001c830                SetDisplayMode
+                0x000000004001f20c                DrawPixelA
+                0x000000004001c85c                GetDisplayMode
+                0x000000004001f994                DrawEllipseA
+                0x000000004001f828                DrawCircleA
+                0x000000004001f300                DrawLineA
+                0x000000004001c754                AttachExtFont
+                0x000000004001c504                AddFont
+                0x000000004001e5ec                SetInvertA
+                0x000000004001d4b8                DrawBitmapA
+                0x000000004001e218                SetTextPosA
+                0x000000004001dd6c                LcdDisplay
+                0x000000004001c928                SelectFont
+                0x000000004001f0a4                lcd_putcharA
+                0x000000004001e3fc                TextOutA
+ .text          0x000000004001fed0      0x5f0 ././btlib/lib/libc.o
+                0x0000000040020054                strcpy
+                0x000000004001ff78                vsprintf
+                0x0000000040020418                tolower
+                0x00000000400200b4                strtol
+                0x000000004001fed0                memchr
+                0x000000004001ffe0                sprintf
+                0x000000004002046c                toupper
+ .text          0x00000000400204c0     0x1960 ././btlib/lib/rtclib.o
+                0x0000000040020e24                RTC_GetGregorianLeapMonth
+                0x000000004002171c                RTC_Jalali2Gregorian
+                0x0000000040020540                RTC_SetDateTime
+                0x00000000400207f0                RTC_CheckGregorianInputDateTime
+                0x0000000040020c48                RTC_GetGregorianDay
+                0x00000000400204c0                RTC_GetDateTime
+                0x00000000400210a8                RTC_Gregorian2Jalali
+                0x0000000040020ee8                RTC_GetGregorianBigMonth
+                0x0000000040020f0c                RTC_GetGregorianDays
+ .text          0x0000000040021e20       0xd4 ././btlib/lib/beeplib.o
+                0x0000000040021e50                Beep_KeySoundDisable
+                0x0000000040021ea4                Beep_EventSound
+                0x0000000040021e94                Beep_EventSoundDisable
+                0x0000000040021e80                Beep_EventSoundEnable
+                0x0000000040021e20                Beep_KeySoundEnable
+ .text          0x0000000040021ef4      0x368 ././btlib/lib/timerlib.o
+                0x0000000040021f88                TIMER_GetElapsed10MSTime
+                0x00000000400221b8                TIMER_WaitKeyPress1MS
+                0x0000000040021f74                TIMER_Get10MSTimer
+                0x0000000040021ff4                TIMER_Get1SECTimer
+                0x0000000040021f08                TIMER_GetElapsed1MSTime
+                0x0000000040021ef4                TIMER_Get1MSTimer
+                0x0000000040022158                TIMER_Wait1MS
+                0x00000000400220f4                TIMER_GetElapsed1SECTime
+ .text          0x000000004002225c      0xad8 ././btlib/lib/lcdlib.o
+                0x000000004002241c                LCD_HighlightOff
+                0x0000000040022358                LCD_HighlightOn
+                0x0000000040022530                LCD_HighlightLineOff
+                0x00000000400224e0                LCD_HighlightLineOn
+                0x00000000400226b0                LCD_ClearScreen
+                0x000000004002225c                LCD_CursorOn
+                0x0000000040022618                LCD_HighlightAllOff
+                0x0000000040022580                LCD_HighlightAllOn
+                0x0000000040022758                LCD_ClearLine
+                0x0000000040022adc                LCD_DisplayLine
+                0x00000000400227ac                LCD_DisplayChar
+                0x00000000400222f0                LCD_CursorOff
+                0x0000000040022894                LCD_DisplayString
+ .text          0x0000000040022d34      0xa94 ././btlib/lib/commlib.o
+                0x0000000040022f2c                RS232_ClearPointer
+                0x0000000040022d34                RS232_OpenPort
+                0x0000000040022ff8                RS232_ClearBuffer
+                0x00000000400236b0                RS232_CheckRxInput
+                0x0000000040023364                RS232_Write
+                0x0000000040023670                RS232_WaitTxDone
+                0x0000000040023184                RS232_Read
+                0x0000000040023618                RS232_CheckTxDone
+ .text          0x00000000400237c8     0x44bc ././btlib/lib/keylib.o
+                0x00000000400258b8                KEY_InputChristianDate
+                0x00000000400260c8                KEY_InputIranianDateTime
+                0x0000000040024ed4                KEY_InputChristianDateTime
+                0x00000000400279f0                KEY_CheckIPAddress
+                0x0000000040024000                KEY_InputAmount
+                0x0000000040023f40                KEY_InputOneNo
+                0x0000000040024cf0                KEY_InputPassWord
+                0x000000004002695c                KEY_InputIranianDate
+                0x0000000040027478                KEY_InputIPAddress
+                0x000000004002701c                KEY_InputTime
+                0x00000000400248dc                KEY_InsertCommaAndDot
+                0x00000000400237c8                KEY_InputNoString
+ .text          0x0000000040027c84       0xf8 ././btlib/lib/sysinfo.o
+                0x0000000040027d0c                SYSINFO_GetHWInformation
+                0x0000000040027c84                SYSINFO_GetBiosVersion
+ .text          0x0000000040027d7c       0xa4 ././btlib/lib/utillib.o
+                0x0000000040027d7c                IndianNo2FarsiNo
+ .text          0x0000000040027e20     0x159c ././btlib/lib/frmwri.o
+                0x000000004002870c                _formatted_write
+ .text          0x00000000400293bc      0x7b0 ././btlib/lib/printf.o
+                0x000000004002949c                OpenDebugPort
+                0x0000000040029534                Debug_Output
+                0x0000000040029524                DisableDebugOutput
+                0x0000000040029418                Rprintf
+ .text          0x0000000040029b6c      0xe48 ././btlib/lib/msrlib.o
+                0x000000004002a1b0                MSR_GetCardPAN
+                0x000000004002a784                MSR_CheckLuhnCheckSum
+                0x000000004002a330                MSR_GetCardExpiryDate
+                0x0000000040029b6c                MSR_GetTrack1Data
+                0x0000000040029e84                MSR_GetTrack3Data
+                0x0000000040029cf8                MSR_GetTrack2Data
+                0x000000004002a514                MSR_GetCardServiceCode
+                0x000000004002a010                MSR_GetCardholderName
+                0x000000004002a93c                MSR_ClearAllCardDataBuffer
+ .text          0x000000004002a9b4      0x168 ./lib/libc.a(memcpy.o)
+                0x000000004002a9b4                memcpy
+ .text          0x000000004002ab1c       0xa8 ./lib/libc.a(memset.o)
+                0x000000004002ab1c                memset
+ .text          0x000000004002abc4      0x168 ./lib/libc.a(strlen.o)
+                0x000000004002abc4                strlen
+ .text          0x000000004002ad2c       0xd0 ./lib/libc.a(strncpy.o)
+                0x000000004002ad2c                strncpy
+ .text          0x000000004002adfc       0x20 ./lib/libc.a(atoi.o)
+                0x000000004002adfc                atoi
+ *fill*         0x000000004002ae1c        0x4 00
+ .text          0x000000004002ae20      0x4c0 ./lib/libe.a(_divdf3.o)
+                0x000000004002ae20                __divdf3
+ .text          0x000000004002b2e0      0x4b8 ./lib/libe.a(_muldf3.o)
+                0x000000004002b2e0                __muldf3
+ .text          0x000000004002b798      0x510 ./lib/libe.a(_adddf3.o)
+                0x000000004002b798                __adddf3
+                0x000000004002bc98                __subdf3
+ .text          0x000000004002bca8       0xe0 ./lib/libe.a(_fixdfsi.o)
+                0x000000004002bca8                __fixdfsi
+ .text          0x000000004002bd88       0xb0 ./lib/libe.a(_floatsidf.o)
+                0x000000004002bd88                __floatsidf
+ .text          0x000000004002be38      0x190 ./lib/libe.a(_floatsisf.o)
+                0x000000004002be38                __floatsisf
+ .text          0x000000004002bfc8       0xc8 ./lib/libe.a(_extendsfdf2.o)
+                0x000000004002bfc8                __extendsfdf2
+ .text          0x000000004002c090      0x288 ./lib/libe.a(_divsf3.o)
+                0x000000004002c090                __divsf3
+ .text          0x000000004002c318       0x68 ./lib/libe.a(_nedf2.o)
+                0x000000004002c318                __nedf2
+ .text          0x000000004002c380       0x68 ./lib/libe.a(_gedf2.o)
+                0x000000004002c380                __gedf2
+ .text          0x000000004002c3e8       0x68 ./lib/libe.a(_ltdf2.o)
+                0x000000004002c3e8                __ltdf2
+ .text          0x000000004002c450       0x68 ./lib/libe.a(_ledf2.o)
+                0x000000004002c450                __ledf2
+ .text          0x000000004002c4b8       0x98 ./lib/libe.a(_orderdf2.o)
+                0x000000004002c4b8                __orderdf2
+ *(.rodata*)
+ .rodata        0x000000004002c550     0x2000 ././EPRCS.o
+                0x000000004002c550                eprcs
+                0x000000004002dd50                DefaultFONT
+                0x000000004002cd50                BoldFont
+ .rodata        0x000000004002e550     0x2d00 ././HAN13.o
+                0x000000004002f950                H2Font
+                0x0000000040030450                H3Font
+                0x000000004002e550                H1Font
+ .rodata        0x0000000040031250       0xa8 ././WPGHFNT.o
+                0x0000000040031250                HanTable1
+                0x00000000400312c8                Type1Table2
+                0x00000000400312b0                Type1Table1
+                0x0000000040031290                HanTable3
+                0x0000000040031270                HanTable2
+                0x00000000400312e0                Type3Table
+ .rodata        0x00000000400312f8      0x600 ././GRAPHIC.o
+                0x00000000400316f8                FLEX5000
+                0x00000000400314f8                FLEX3100
+                0x00000000400312f8                BitelLogo
+ .rodata        0x00000000400318f8       0x14 ././RefTable.o
+                0x00000000400318f8                AppStrName
+ .rodata        0x000000004003190c       0x3c ././main.o
+                0x000000004003190c                DOTY
+ .rodata        0x0000000040031948     0x3490 ././sfont_t.o
+                0x000000004003306c                Font6x8
+                0x0000000040032acc                Font24x32
+                0x0000000040034a74                msg_tbl1
+                0x0000000040031b84                Font8x8
+                0x0000000040031948                Font4x6
+                0x0000000040034a94                Graphic1
+                0x0000000040034a84                msg_tbl4
+                0x000000004003209c                Font8x16
+ .rodata        0x0000000040034dd8       0x24 ././btlib/bt_driver/sfont.o
+ .rodata        0x0000000040034dfc      0x104 ././btlib/lib/libc.o
+                0x0000000040034dfc                _ctype
+ .rodata        0x0000000040034f00       0x3c ././btlib/lib/rtclib.o
+ .rodata        0x0000000040034f3c       0x14 ././btlib/lib/lcdlib.o
+ .rodata        0x0000000040034f50       0x20 ././btlib/lib/commlib.o
+                0x0000000040034f50                BAUD_RATE_TABLE
+ .rodata        0x0000000040034f70      0x298 ././btlib/lib/frmwri.o
+ .rodata        0x0000000040035208       0x50 ././btlib/lib/printf.o
+                0x0000000040035258                _etext = .
+                0x0000000040035258                PROVIDE (etext, .)
+
+.flash.buffer   0x0000000050000000    0x10000
+                0x0000000050010000                . = (. + 0x10000)
+ *fill*         0x0000000050000000    0x10000 00
+
+.com.text       0x0000000050010000        0x0
+                0x0000000050010000                __com_ram_start = .
+ *(.text.ram)
+                0x0000000050010000                __com_ram_end = .
+                0x0000000050010000                __com_rom_start = LOADADDR (.com.text)
+
+.lib.bss        0x0000000050010000    0x16aa4
+                0x0000000050010000                __lib_bss_start = .
+ *(.lib.ram)
+ .lib.ram       0x0000000050010000    0x16aa0 ././btlib/bt_driver/asmutil.o
+                0x0000000050026a0a                GRAZERO
+                0x00000000500269d5                STBLIMIT
+                0x00000000500269d4                KEYFWDD
+                0x0000000050026a1b                KSPOINT
+                0x00000000500269a5                CRDEPNT3
+                0x0000000050026a1e                INTSND_STS
+                0x0000000050026720                INPUT_COUNT
+                0x0000000050010060                DOT_BUFFER1
+                0x00000000500269ed                PRT3IN_FLG
+                0x00000000500269c8                BUZCTL
+                0x0000000050026370                CURRENT_TIME
+                0x0000000050013320                ATTB_BUFFER4
+                0x00000000500265ec                hal_interrupt_handlers
+                0x00000000500266f4                COM0T_IPOINT
+                0x0000000050026a18                ADDISP
+                0x000000005002669c                PRTFONTADDR
+                0x00000000500125a0                ATTB_BUFFER1
+                0x0000000050026a30                LCD_FUNC
+                0x00000000500113a0                CHAR_BUFFER2
+                0x0000000050026a0c                LINESPACE
+                0x0000000050024854                _COMRX_TEMP
+                0x00000000500261b8                CARDBIT3
+                0x0000000050026994                CARDNCOUNT3
+                0x00000000500269f9                PRT_COUNT
+                0x000000005002676c                timer2back
+                0x00000000500269ea                PRINTER_STS
+                0x0000000050026548                GRADAT
+                0x00000000500269e3                GRAPHICS_CTL
+                0x0000000050026996                ADBATR
+                0x00000000500269fe                PRINT_MODE
+                0x0000000050024820                MULTI_ORDER
+                0x0000000050026394                KEY_BUFFER
+                0x00000000500269e8                PRINTER_ERR
+                0x00000000500269e7                PRINTER_FLG
+                0x00000000500269cb                LCDBLKC
+                0x00000000500269f3                LINE_FEED1
+                0x0000000050026a2e                CL_ENABLED
+                0x00000000500269d0                SERPNT
+                0x0000000050015c20                COM0T_BUFFER
+                0x000000005002698c                ADCONR
+                0x00000000500269df                DOTGRA2
+                0x00000000500269af                HAVEPRTFONT2
+                0x0000000050026a20                INTSND_BIT
+                0x00000000500269cc                LCDCURP
+                0x00000000500269a2                CRDDPNT2
+                0x0000000050026a17                SENSORONCE
+                0x00000000500266bc                SAVECOUNT
+                0x000000005001fc20                COM3R_BUFFER
+                0x00000000500266d8                COM3T_IPOINT
+                0x0000000050026694                FLASH_ADDRESS
+                0x00000000500269eb                PRINTER_WRK
+                0x00000000500266b0                LONGTIMER
+                0x00000000500269bd                DSPCFLG
+                0x00000000500264f0                TELNUMBER
+                0x0000000050021c20                COM3T_BUFFER
+                0x0000000050026a88                RAM_BT_flash_unprotect
+                0x00000000500269b7                TB05WRK
+                0x00000000500269ae                HAVELCDFONT2
+                0x0000000050026774                ENDMARKLC
+                0x0000000050026710                COM1R_COUNT
+                0x000000005002698e                NOPAPERLIMIT
+                0x00000000500269c4                KEY_WPOINT
+                0x0000000050026a90                RAM_BT_flash_get_info
+                0x0000000050026688                DWFONTADDR
+                0x00000000500269ce                GRA_MOVE
+                0x00000000500266f0                COM0R_IPOINT
+                0x000000005002677c                CrcTable
+                0x000000005002699d                MTFINALERR
+                0x00000000500269f2                LINE_FEED
+                0x00000000500269d2                GEMRXD
+                0x00000000500263d8                TEXT_KEEP
+                0x00000000500269ee                LFORDER
+                0x0000000050026a01                ADCTL
+                0x000000005001dc20                COM2T_BUFFER
+                0x00000000500266c4                COM2R_IPOINT
+                0x00000000500264b0                AHNTEMP
+                0x000000005002699f                CRDEPNT
+                0x00000000500269f5                CR_NEXT_LFWRK
+                0x00000000500266a8                LCDFONTADDR2
+                0x00000000500269d1                TXCTL
+                0x0000000050026a23                PRT_VS_BATT_COMP
+                0x00000000500269c0                KJOHAP1
+                0x0000000050026a12                BACKTIME
+                0x0000000050026a25                MULTI_STEP
+                0x0000000050026064                PRT_EBUFFER
+                0x000000005002699a                MTTIMER
+                0x0000000050026738                TIME_BASE10
+                0x0000000050026460                SERBUF
+                0x00000000500269c3                KEY_RPOINT
+                0x0000000050026054                CHAR_FILL1
+                0x00000000500269fd                STBOUTDATA
+                0x0000000050026a15                TXDELAYCH
+                0x00000000500269b0                PRIVKEY
+                0x00000000500269cd                SCITX
+                0x00000000500266b8                BUFFERSIZE
+                0x0000000050026680                SAVE_SOURCE
+                0x0000000050026a94                RAM_BT_flash_init
+                0x0000000050026a0f                PPROTEC
+                0x0000000050011ca0                CHAR_BUFFER4
+                0x00000000500269da                INTPINPADPNT
+                0x00000000500269f1                OR_DATA
+                0x0000000050026734                STIME_BASE10
+                0x00000000500269d9                INTPINPADINT
+                0x0000000050026a22                INTSND_DATA
+                0x00000000500266a4                PRTFONTADDR2
+                0x00000000500269a9                CBITPNT2
+                0x00000000500269be                CURCFLG
+                0x0000000050010000                DSPBUF0
+                0x0000000050026730                GRAWRK
+                0x00000000500269d6                FLASHFUNCTION
+                0x0000000050026a24                MULTI_EXIST
+                0x0000000050026674                FLASHLIMIT
+                0x0000000050026a2d                SPIIRQED
+                0x000000005002670c                COM1T_IPOINT
+                0x00000000500269a3                CRDEPNT2
+                0x0000000050026718                COM1R_MPOINT
+                0x0000000050026764                SUPADDRESS
+                0x0000000050026a07                GRAOFFS
+                0x00000000500269f7                PRT_RPOINT
+                0x000000005002699b                CRDSETUP
+                0x00000000500269b8                V0SAVE
+                0x00000000500269b1                KSTEP
+                0x0000000050026a08                GRASTBK
+                0x00000000500269a0                CBITPNT
+                0x00000000500269e2                GRAXWRK
+                0x0000000050026754                MODEMTINC
+                0x0000000050026728                SC_INPUTP
+                0x0000000050026998                LOW_BATT_DELAY
+                0x00000000500266d0                COM2R_MPOINT
+                0x00000000500269ab                CRDCFLG
+                0x0000000050023c20                SC_OUTPUT
+                0x00000000500269ef                INTTIME_INDEX
+                0x0000000050026a05                PRTPREF
+                0x0000000050012a20                ATTB_BUFFER2
+                0x0000000050011820                CHAR_BUFFER3
+                0x00000000500262c8                CARDRDB3
+                0x0000000050026118                CARDBIT2
+                0x0000000050026a0b                BATTOFFS
+                0x00000000500269c2                TB10WRK
+                0x00000000500269bf                KJOHAP0
+                0x0000000050026768                SEXISTADDRESS
+                0x0000000050026a03                INTTIMEI
+                0x0000000050026988                GRAYWID
+                0x000000005002672c                GRA_TIME
+                0x0000000050026078                CARDBIT
+                0x0000000050026690                MSG_1TBL
+                0x00000000500269a4                CRDDPNT3
+                0x00000000500269b4                EDITMIN
+                0x00000000500264e0                PWR_SAV_STS
+                0x0000000050026a27                MULTI_TIMEDELAY
+                0x000000005002674c                MON_TIME
+                0x00000000500269d8                PRTMODE
+                0x00000000500266dc                COM3R_IPOINT
+                0x00000000500269e5                PRT_PAGE
+                0x00000000500269c7                TB20WRK
+                0x000000005002698a                HEAD_TP
+                0x0000000050017c20                COM1R_BUFFER
+                0x0000000050026a2f                DRAM_RUNNING
+                0x0000000050026a2c                SPIINITED
+                0x0000000050026a84                RAM_BT_flash_erase
+                0x0000000050026a02                ADFINR
+                0x00000000500269e6                PRT_LINE
+                0x0000000050026a00                ADCOUNT
+                0x00000000500269dd                RLCDCONT
+                0x0000000050026980                PORTSAVE
+                0x00000000500269b6                LCDHW
+                0x00000000500266e0                COM3R_COUNT
+                0x0000000050026a9c                RAM_memcmp
+                0x0000000050026758                MODEMTDEC
+                0x00000000500269a7                CBITWRK
+                0x000000005002671c                COM1T_MPOINT
+                0x00000000500269d3                SYNCCKP
+                0x00000000500265dc                RANDOM_NUMBER
+                0x00000000500266ec                COM3T_MPOINT
+                0x00000000500269c5                KEY_COUNT
+                0x00000000500269dc                FLOWMOD
+                0x00000000500263c8                RTC_BUFFER
+                0x00000000500269b5                EDITMAX
+                0x0000000050024020                MULTI_STACK
+                0x0000000050010010                DSPBUF1
+                0x0000000050026a14                IDLEMODE
+                0x00000000500269b2                EDITCUR
+                0x0000000050026a13                TBSECWRK
+                0x000000005002668c                MSG_4TBL
+                0x0000000050026a04                INTTIMES
+                0x0000000050026704                COM0T_MPOINT
+                0x0000000050026a06                GRADENS
+                0x00000000500269ff                PRINTWAIT
+                0x000000005002667c                GRAADDR
+                0x0000000050026a10                NO_PAPER_FEED
+                0x00000000500269bb                DSPPCNT
+                0x0000000050026538                KDVAL
+                0x00000000500269fa                HAVEDWFONT
+                0x0000000050026714                COM1T_COUNT
+                0x0000000050026750                APPCMD
+                0x00000000500269e1                GRAXWID
+                0x00000000500269d7                LCDMODE
+                0x0000000050026a16                TXDELAYCH2
+                0x000000005002605c                STBCNT
+                0x0000000050012ea0                ATTB_BUFFER3
+                0x00000000500269f0                PRTSTS
+                0x00000000500269ac                HAVELCDFONT
+                0x0000000050026670                INTTIME
+                0x00000000500269bc                DSPLINE
+                0x0000000050010f20                CHAR_BUFFER1
+                0x0000000050026744                PRTHOLDTIME
+                0x00000000500264d0                INTPINPADBUF
+                0x00000000500269ca                BUZINDEX
+                0x00000000500266a0                LCDFONTADDR
+                0x0000000050026a1a                KEYOUTF
+                0x00000000500266c8                COM2R_COUNT
+                0x00000000500265c0                TPHDINTSAVE
+                0x0000000050026724                SC_POINT
+                0x0000000050026560                RAMREFTABLE
+                0x00000000500266fc                COM0T_COUNT
+                0x0000000050012120                CHAR_BUFFER5
+                0x0000000050023e20                SC_INPUT
+                0x0000000050026380                PIN_MESSAGE
+                0x00000000500266b4                GET1MTIMER
+                0x0000000050026a29                MULTI_MODE
+                0x0000000050026074                FLASH_BUFFER
+                0x00000000500269db                INTPINPADACT
+                0x0000000050026a1f                INTSND_CNT
+                0x00000000500269ec                PRINTER_FNT
+                0x000000005002699e                CRDDPNT
+                0x0000000050026a8c                RAM_BT_flash_shutdown
+                0x00000000500269a6                CBITPNT3
+                0x0000000050026530                KIVAL
+                0x00000000500269c6                TB05LCD_WRK
+                0x00000000500269b3                EDITMOD
+                0x00000000500266d4                COM2T_MPOINT
+                0x000000005002673c                TIME_BASE0
+                0x0000000050026a0e                ACCSTEP
+                0x000000005002675c                TXDELAYTIME
+                0x0000000050013c20                COM0R_BUFFER
+                0x0000000050026a0d                LINESPACEW
+                0x0000000050026748                PINPAD_TIME
+                0x0000000050026458                RS232_STATUS
+                0x0000000050026760                TXDELAYTIME2
+                0x0000000050026708                COM1R_IPOINT
+                0x00000000500269fc                LFCOUNT
+                0x0000000050026338                CARDRDB2
+                0x00000000500266cc                COM2T_COUNT
+                0x0000000050019c20                COM1T_BUFFER
+                0x0000000050026418                EDIT_BUFFER
+                0x0000000050026a11                PPRORUN
+                0x00000000500269c9                BUZWRK
+                0x00000000500266c0                COM2T_IPOINT
+                0x0000000050026a09                GRASTBW
+                0x00000000500269e4                PRINTING_NEED
+                0x00000000500269c1                LCDOUTR
+                0x00000000500269ad                HAVEPRTFONT
+                0x00000000500269fb                PRT_HOLD
+                0x0000000050026700                COM0R_MPOINT
+                0x00000000500269e0                GRASPOS
+                0x0000000050026992                CARDNCOUNT2
+                0x0000000050026a19                ICON_DIS_NEED
+                0x00000000500107c0                DOT_BUFFER2
+                0x0000000050026a1c                KEYSDEFINE
+                0x0000000050026684                SAVE_DIST
+                0x00000000500263b4                RTCCLKSAVE
+                0x000000005001bc20                COM2R_BUFFER
+                0x00000000500269cf                TEXT_COUNT
+                0x00000000500269a8                CBITWRK3
+                0x00000000500269aa                CBITWRK2
+                0x00000000500269f4                LINE_FEED2
+                0x000000005002699c                UNDERCRD
+                0x0000000050010040                FONTBUF
+                0x0000000050026a98                RAM_memcpy
+                0x00000000500266e4                COM3T_COUNT
+                0x00000000500269f8                PRT_WPOINT
+                0x00000000500266ac                GRAFONTADDR
+                0x00000000500266f8                COM0R_COUNT
+                0x0000000050026778                ENDMARKAFTER
+                0x0000000050026a28                MULTI_STACKSIZE
+                0x0000000050026a1d                LOW_BATT_DISP
+                0x0000000050025454                _COMTX_TEMP
+                0x0000000050026258                CARDRDB
+                0x0000000050024834                TASK_SEQ
+                0x0000000050024830                MULTI_STACKPOINT
+                0x0000000050010020                DSPBUF2
+                0x0000000050026a2a                MULTIUSED
+                0x00000000500266e8                COM3R_MPOINT
+                0x0000000050026698                FLASH_WCOUNT
+                0x0000000050010030                DSPBUF3
+                0x000000005002697c                genPoly
+                0x00000000500263b8                L2_BUFFER
+                0x0000000050026540                KEYOUT
+                0x0000000050026a21                INTSND_UNDER
+                0x0000000050026990                CARDNCOUNT
+                0x00000000500269b9                CURSORP
+                0x00000000500269ba                DSPPBUF
+                0x0000000050026a26                MULTI_PRIV
+                0x00000000500269a1                CRDBCNT2
+                0x00000000500269e9                PRINTER_CTL
+                0x000000005002666c                PDOTLAST
+                0x0000000050026770                PSEEKLIMIT
+                0x0000000050026a2b                CL_INTERFACE
+                0x0000000050026740                TIME_BASE1
+                0x00000000500269de                DOTGRA1
+                0x00000000500269f6                FORMFEED
+                0x00000000500137a0                ATTB_BUFFER5
+                0x0000000050026678                NEWGRAFONTADDR
+ .lib.ram       0x0000000050026aa0        0x4 ././btlib/bt_driver/prtutil.o
+                0x0000000050026aa0                PRT_FUNC
+
+.hal.heap       0x0000000050026aa4     0x1000
+                0x0000000050026aa4                __hal_heap_start = .
+                0x0000000050027aa4                . = (. + 0x1000)
+ *fill*         0x0000000050026aa4     0x1000 00
+                0x0000000050027aa4                __hal_heap_end = .
+
+.emv.bss
+ hal*(.bss COMMON .sbss .scommon)
+ emv*(.sbss .scommon .bss COMMON)
+ sc_at83*(.bss COMMON .sbss .scommon)
+ *(SORT(.sys_table*emv*))
+ *(SORT(.sys_table*))
+                0x0000000050027aa4                __lib_bss_end = .
+
+.usr.sbss       0x0000000050027aa4       0x2d
+                0x0000000050027aa4                __usr_bss_start = .
+                0x0000000050027aa4                _fbss = .
+ *(.sbss .scommon)
+ .scommon       0x0000000050027aa4        0x4 ././WPGHFNT.o
+                0x0000000050027aa4                KJOHAP
+ .scommon       0x0000000050027aa8       0x20 ././main.o
+                0x0000000050027aa8                pScrImg
+                0x0000000050027aac                yScr
+                0x0000000050027ab0                xScr
+                0x0000000050027ab4                iScrHeight
+                0x0000000050027ab8                S_EvenOdd
+                0x0000000050027abc                tScr
+                0x0000000050027ac0                iScrWidth
+                0x0000000050027ac4                ScrProcess
+ .scommon       0x0000000050027ac8        0x4 ././sfont_t.o
+                0x0000000050027ac8                cstsfg
+ .scommon       0x0000000050027acc        0x4 ././btlib/lib/libc.o
+                0x0000000050027acc                errno
+ .scommon       0x0000000050027ad0        0x1 ././btlib/lib/keylib.o
+                0x0000000050027ad0                ucKeyCnt
+
+.usr.bss        0x0000000050027ad4     0x3c3a
+ *(.bss COMMON)
+ COMMON         0x0000000050027ad4     0x1000 ././main.o
+                0x0000000050027ad4                RxStream
+                0x00000000500282d4                TxStream
+ .bss           0x0000000050028ad4        0x4 ././sfont_t.o
+                0x0000000050028ad4                iSel
+ .bss           0x0000000050028ad8     0x2320 ././btlib/bt_driver/sfont.o
+ COMMON         0x000000005002adf8      0x880 ././btlib/bt_driver/sfont.o
+                0x000000005002adf8                EXTFONTBUF
+                0x000000005002ae78                LcdDispBuf
+                0x000000005002b278                GraphicBuf
+ .bss           0x000000005002b678        0x1 ././btlib/lib/beeplib.o
+ *fill*         0x000000005002b679        0x3 00
+ .bss           0x000000005002b67c        0x4 ././btlib/lib/lcdlib.o
+ .bss           0x000000005002b680        0x1 ././btlib/lib/commlib.o
+ *fill*         0x000000005002b681        0x3 00
+ .bss           0x000000005002b684       0x88 ././btlib/lib/frmwri.o
+ .bss           0x000000005002b70c        0x2 ././btlib/lib/printf.o
+                0x000000005002b70e                __usr_bss_end = .
+                0x000000005002b70e                __usr_end = .
+
+.usr.data       0x000000005002b710        0x4 load address 0x0000000040035260
+                0x000000005002b710                __usr_ram_start = .
+                0x000000005002b710                _fdata = .
+ *(.data .sdata)
+ .data          0x000000005002b710        0x4 ././sfont_t.o
+                0x000000005002b710                contflag
+ *(.lit4 .lit8)
+ *(SORT(.dev*))
+                0x000000005002b714                _edata = <code 340> (.)
+                0x000000005002b714                __usr_ram_end = .
+                0x0000000040035260                __usr_rom_start = LOADADDR (.usr.data)
+                0x000000005002b714                PROVIDE (edata, .)
+
+.rel.dyn
+START GROUP
+LOAD ./lib/atoflib.a
+LOAD ./lib/libc.a
+LOAD ./lib/libe.a
+LOAD ./lib/emvlib.a
+LOAD ././EPRCS.o
+LOAD ././HAN13.o
+LOAD ././WPGHFNT.o
+LOAD ././libc.o
+LOAD ././GRAPHIC.o
+LOAD ././RefTable.o
+LOAD ././main.o
+LOAD ././sfont_t.o
+LOAD ././LCDLIB.o
+LOAD ././btlib/bt_driver/cstartup.o
+LOAD ././btlib/bt_driver/btutils.o
+LOAD ././btlib/bt_driver/asmutil.o
+LOAD ././btlib/bt_driver/prtutil.o
+LOAD ././btlib/bt_driver/prtfont.o
+LOAD ././btlib/bt_driver/sfont.o
+LOAD ././btlib/lib/libc.o
+LOAD ././btlib/lib/rtclib.o
+LOAD ././btlib/lib/beeplib.o
+LOAD ././btlib/lib/timerlib.o
+LOAD ././btlib/lib/lcdlib.o
+LOAD ././btlib/lib/commlib.o
+LOAD ././btlib/lib/keylib.o
+LOAD ././btlib/lib/sysinfo.o
+LOAD ././btlib/lib/utillib.o
+LOAD ././btlib/lib/frmwri.o
+LOAD ././btlib/lib/printf.o
+LOAD ././btlib/lib/msrlib.o
+END GROUP
+OUTPUT(./LCD_TEST_release.elf elf32-tradlittlemips)
+
+.reginfo        0x0000000000000000       0x18
+ .reginfo       0x0000000000000000       0x18 ././EPRCS.o
+
+.pdr            0x0000000000000000     0x3ac0
+ .pdr           0x0000000000000000       0x80 ././WPGHFNT.o
+ .pdr           0x0000000000000080       0xa0 ././main.o
+ .pdr           0x0000000000000120       0xc0 ././sfont_t.o
+ .pdr           0x00000000000001e0       0xa0 ././btlib/bt_driver/cstartup.o
+ .pdr           0x0000000000000280      0xd60 ././btlib/bt_driver/btutils.o
+ .pdr           0x0000000000000fe0     0x16e0 ././btlib/bt_driver/asmutil.o
+ .pdr           0x00000000000026c0      0x380 ././btlib/bt_driver/prtutil.o
+ .pdr           0x0000000000002a40      0x3e0 ././btlib/bt_driver/sfont.o
+ .pdr           0x0000000000002e20      0x100 ././btlib/lib/libc.o
+ .pdr           0x0000000000002f20      0x120 ././btlib/lib/rtclib.o
+ .pdr           0x0000000000003040       0xa0 ././btlib/lib/beeplib.o
+ .pdr           0x00000000000030e0      0x100 ././btlib/lib/timerlib.o
+ .pdr           0x00000000000031e0      0x1a0 ././btlib/lib/lcdlib.o
+ .pdr           0x0000000000003380      0x100 ././btlib/lib/commlib.o
+ .pdr           0x0000000000003480      0x180 ././btlib/lib/keylib.o
+ .pdr           0x0000000000003600       0x40 ././btlib/lib/sysinfo.o
+ .pdr           0x0000000000003640       0x20 ././btlib/lib/utillib.o
+ .pdr           0x0000000000003660       0x40 ././btlib/lib/frmwri.o
+ .pdr           0x00000000000036a0       0xa0 ././btlib/lib/printf.o
+ .pdr           0x0000000000003740      0x120 ././btlib/lib/msrlib.o
+ .pdr           0x0000000000003860       0x20 ./lib/libc.a(memcpy.o)
+ .pdr           0x0000000000003880       0x20 ./lib/libc.a(memset.o)
+ .pdr           0x00000000000038a0       0x20 ./lib/libc.a(strlen.o)
+ .pdr           0x00000000000038c0       0x20 ./lib/libc.a(strncpy.o)
+ .pdr           0x00000000000038e0       0x20 ./lib/libc.a(atoi.o)
+ .pdr           0x0000000000003900       0x20 ./lib/libe.a(_divdf3.o)
+ .pdr           0x0000000000003920       0x20 ./lib/libe.a(_muldf3.o)
+ .pdr           0x0000000000003940       0x40 ./lib/libe.a(_adddf3.o)
+ .pdr           0x0000000000003980       0x20 ./lib/libe.a(_fixdfsi.o)
+ .pdr           0x00000000000039a0       0x20 ./lib/libe.a(_floatsidf.o)
+ .pdr           0x00000000000039c0       0x20 ./lib/libe.a(_floatsisf.o)
+ .pdr           0x00000000000039e0       0x20 ./lib/libe.a(_extendsfdf2.o)
+ .pdr           0x0000000000003a00       0x20 ./lib/libe.a(_divsf3.o)
+ .pdr           0x0000000000003a20       0x20 ./lib/libe.a(_nedf2.o)
+ .pdr           0x0000000000003a40       0x20 ./lib/libe.a(_gedf2.o)
+ .pdr           0x0000000000003a60       0x20 ./lib/libe.a(_ltdf2.o)
+ .pdr           0x0000000000003a80       0x20 ./lib/libe.a(_ledf2.o)
+ .pdr           0x0000000000003aa0       0x20 ./lib/libe.a(_orderdf2.o)
+
+.mdebug.abi32   0x0000000000000000        0x0
+
+.debug_abbrev   0x0000000000000000     0x16f3
+ .debug_abbrev  0x0000000000000000       0x5a ././EPRCS.o
+ .debug_abbrev  0x000000000000005a       0x5a ././HAN13.o
+ .debug_abbrev  0x00000000000000b4       0xbf ././WPGHFNT.o
+ .debug_abbrev  0x0000000000000173        0x1 ././libc.o
+ .debug_abbrev  0x0000000000000174       0x49 ././GRAPHIC.o
+ .debug_abbrev  0x00000000000001bd       0x6a ././RefTable.o
+ .debug_abbrev  0x0000000000000227      0x136 ././main.o
+ .debug_abbrev  0x000000000000035d      0x10e ././sfont_t.o
+ .debug_abbrev  0x000000000000046b        0x1 ././LCDLIB.o
+ .debug_abbrev  0x000000000000046c      0x246 ././btlib/bt_driver/asmutil.o
+ .debug_abbrev  0x00000000000006b2      0x12b ././btlib/bt_driver/prtutil.o
+ .debug_abbrev  0x00000000000007dd       0x49 ././btlib/bt_driver/prtfont.o
+ .debug_abbrev  0x0000000000000826      0x21b ././btlib/bt_driver/sfont.o
+ .debug_abbrev  0x0000000000000a41       0xc7 ././btlib/lib/libc.o
+ .debug_abbrev  0x0000000000000b08      0x136 ././btlib/lib/rtclib.o
+ .debug_abbrev  0x0000000000000c3e       0x74 ././btlib/lib/beeplib.o
+ .debug_abbrev  0x0000000000000cb2       0xd8 ././btlib/lib/timerlib.o
+ .debug_abbrev  0x0000000000000d8a      0x123 ././btlib/lib/lcdlib.o
+ .debug_abbrev  0x0000000000000ead      0x113 ././btlib/lib/commlib.o
+ .debug_abbrev  0x0000000000000fc0      0x115 ././btlib/lib/keylib.o
+ .debug_abbrev  0x00000000000010d5       0x5d ././btlib/lib/sysinfo.o
+ .debug_abbrev  0x0000000000001132       0x66 ././btlib/lib/utillib.o
+ .debug_abbrev  0x0000000000001198       0xf6 ././btlib/lib/frmwri.o
+ .debug_abbrev  0x000000000000128e       0xcb ././btlib/lib/printf.o
+ .debug_abbrev  0x0000000000001359      0x115 ././btlib/lib/msrlib.o
+ .debug_abbrev  0x000000000000146e       0x14 ./lib/libc.a(memcpy.o)
+ .debug_abbrev  0x0000000000001482       0x14 ./lib/libc.a(memset.o)
+ .debug_abbrev  0x0000000000001496       0x14 ./lib/libc.a(strlen.o)
+ .debug_abbrev  0x00000000000014aa       0x23 ./lib/libc.a(strncpy.o)
+ .debug_abbrev  0x00000000000014cd       0x23 ./lib/libc.a(atoi.o)
+ .debug_abbrev  0x00000000000014f0       0x23 ./lib/libe.a(_divdf3.o)
+ .debug_abbrev  0x0000000000001513       0x23 ./lib/libe.a(_muldf3.o)
+ .debug_abbrev  0x0000000000001536       0x23 ./lib/libe.a(_adddf3.o)
+ .debug_abbrev  0x0000000000001559       0x23 ./lib/libe.a(_fixdfsi.o)
+ .debug_abbrev  0x000000000000157c       0x23 ./lib/libe.a(_floatsidf.o)
+ .debug_abbrev  0x000000000000159f       0x23 ./lib/libe.a(_floatsisf.o)
+ .debug_abbrev  0x00000000000015c2       0x23 ./lib/libe.a(_extendsfdf2.o)
+ .debug_abbrev  0x00000000000015e5       0x23 ./lib/libe.a(_divsf3.o)
+ .debug_abbrev  0x0000000000001608       0x32 ./lib/libe.a(_nedf2.o)
+ .debug_abbrev  0x000000000000163a       0x32 ./lib/libe.a(_gedf2.o)
+ .debug_abbrev  0x000000000000166c       0x32 ./lib/libe.a(_ltdf2.o)
+ .debug_abbrev  0x000000000000169e       0x32 ./lib/libe.a(_ledf2.o)
+ .debug_abbrev  0x00000000000016d0       0x23 ./lib/libe.a(_orderdf2.o)
+
+.debug_info     0x0000000000000000     0xd1c5
+ .debug_info    0x0000000000000000      0x125 ././EPRCS.o
+ .debug_info    0x0000000000000125      0x128 ././HAN13.o
+ .debug_info    0x000000000000024d      0x4a8 ././WPGHFNT.o
+ .debug_info    0x00000000000006f5      0x126 ././GRAPHIC.o
+ .debug_info    0x000000000000081b      0x23b ././RefTable.o
+ .debug_info    0x0000000000000a56      0x3bc ././main.o
+ .debug_info    0x0000000000000e12      0x4e7 ././sfont_t.o
+ .debug_info    0x00000000000012f9     0x5a9b ././btlib/bt_driver/asmutil.o
+ .debug_info    0x0000000000006d94     0x1183 ././btlib/bt_driver/prtutil.o
+ .debug_info    0x0000000000007f17       0xff ././btlib/bt_driver/prtfont.o
+ .debug_info    0x0000000000008016     0x139f ././btlib/bt_driver/sfont.o
+ .debug_info    0x00000000000093b5      0x3c9 ././btlib/lib/libc.o
+ .debug_info    0x000000000000977e      0x7e9 ././btlib/lib/rtclib.o
+ .debug_info    0x0000000000009f67      0x21a ././btlib/lib/beeplib.o
+ .debug_info    0x000000000000a181      0x424 ././btlib/lib/timerlib.o
+ .debug_info    0x000000000000a5a5      0x5f4 ././btlib/lib/lcdlib.o
+ .debug_info    0x000000000000ab99      0x61b ././btlib/lib/commlib.o
+ .debug_info    0x000000000000b1b4      0x9ce ././btlib/lib/keylib.o
+ .debug_info    0x000000000000bb82      0x16f ././btlib/lib/sysinfo.o
+ .debug_info    0x000000000000bcf1      0x189 ././btlib/lib/utillib.o
+ .debug_info    0x000000000000be7a      0x42a ././btlib/lib/frmwri.o
+ .debug_info    0x000000000000c2a4      0x366 ././btlib/lib/printf.o
+ .debug_info    0x000000000000c60a      0x671 ././btlib/lib/msrlib.o
+ .debug_info    0x000000000000cc7b       0xc0 ./lib/libc.a(memcpy.o)
+ .debug_info    0x000000000000cd3b       0xc0 ./lib/libc.a(memset.o)
+ .debug_info    0x000000000000cdfb       0xc0 ./lib/libc.a(strlen.o)
+ .debug_info    0x000000000000cebb       0x30 ./lib/libc.a(strncpy.o)
+ .debug_info    0x000000000000ceeb       0x30 ./lib/libc.a(atoi.o)
+ .debug_info    0x000000000000cf1b       0x30 ./lib/libe.a(_divdf3.o)
+ .debug_info    0x000000000000cf4b       0x30 ./lib/libe.a(_muldf3.o)
+ .debug_info    0x000000000000cf7b       0x42 ./lib/libe.a(_adddf3.o)
+ .debug_info    0x000000000000cfbd       0x30 ./lib/libe.a(_fixdfsi.o)
+ .debug_info    0x000000000000cfed       0x30 ./lib/libe.a(_floatsidf.o)
+ .debug_info    0x000000000000d01d       0x30 ./lib/libe.a(_floatsisf.o)
+ .debug_info    0x000000000000d04d       0x30 ./lib/libe.a(_extendsfdf2.o)
+ .debug_info    0x000000000000d07d       0x30 ./lib/libe.a(_divsf3.o)
+ .debug_info    0x000000000000d0ad       0x3a ./lib/libe.a(_nedf2.o)
+ .debug_info    0x000000000000d0e7       0x3a ./lib/libe.a(_gedf2.o)
+ .debug_info    0x000000000000d121       0x3a ./lib/libe.a(_ltdf2.o)
+ .debug_info    0x000000000000d15b       0x3a ./lib/libe.a(_ledf2.o)
+ .debug_info    0x000000000000d195       0x30 ./lib/libe.a(_orderdf2.o)
+
+.debug_line     0x0000000000000000     0x2ffd
+ .debug_line    0x0000000000000000       0x25 ././EPRCS.o
+ .debug_line    0x0000000000000025       0x25 ././HAN13.o
+ .debug_line    0x000000000000004a       0x7e ././WPGHFNT.o
+ .debug_line    0x00000000000000c8       0x27 ././GRAPHIC.o
+ .debug_line    0x00000000000000ef       0x28 ././RefTable.o
+ .debug_line    0x0000000000000117      0x161 ././main.o
+ .debug_line    0x0000000000000278      0x1d8 ././sfont_t.o
+ .debug_line    0x0000000000000450      0xa3a ././btlib/bt_driver/asmutil.o
+ .debug_line    0x0000000000000e8a      0x41a ././btlib/bt_driver/prtutil.o
+ .debug_line    0x00000000000012a4       0x27 ././btlib/bt_driver/prtfont.o
+ .debug_line    0x00000000000012cb      0x40e ././btlib/bt_driver/sfont.o
+ .debug_line    0x00000000000016d9      0x11d ././btlib/lib/libc.o
+ .debug_line    0x00000000000017f6      0x1f5 ././btlib/lib/rtclib.o
+ .debug_line    0x00000000000019eb       0x50 ././btlib/lib/beeplib.o
+ .debug_line    0x0000000000001a3b       0xd4 ././btlib/lib/timerlib.o
+ .debug_line    0x0000000000001b0f      0x140 ././btlib/lib/lcdlib.o
+ .debug_line    0x0000000000001c4f      0x130 ././btlib/lib/commlib.o
+ .debug_line    0x0000000000001d7f      0x505 ././btlib/lib/keylib.o
+ .debug_line    0x0000000000002284       0x55 ././btlib/lib/sysinfo.o
+ .debug_line    0x00000000000022d9       0x4b ././btlib/lib/utillib.o
+ .debug_line    0x0000000000002324      0x230 ././btlib/lib/frmwri.o
+ .debug_line    0x0000000000002554      0x12a ././btlib/lib/printf.o
+ .debug_line    0x000000000000267e      0x1b5 ././btlib/lib/msrlib.o
+ .debug_line    0x0000000000002833       0xd3 ./lib/libc.a(memcpy.o)
+ .debug_line    0x0000000000002906       0xa2 ./lib/libc.a(memset.o)
+ .debug_line    0x00000000000029a8       0xa0 ./lib/libc.a(strlen.o)
+ .debug_line    0x0000000000002a48       0x63 ./lib/libc.a(strncpy.o)
+ .debug_line    0x0000000000002aab       0x60 ./lib/libc.a(atoi.o)
+ .debug_line    0x0000000000002b0b       0x61 ./lib/libe.a(_divdf3.o)
+ .debug_line    0x0000000000002b6c       0x61 ./lib/libe.a(_muldf3.o)
+ .debug_line    0x0000000000002bcd       0x61 ./lib/libe.a(_adddf3.o)
+ .debug_line    0x0000000000002c2e       0x62 ./lib/libe.a(_fixdfsi.o)
+ .debug_line    0x0000000000002c90       0x62 ./lib/libe.a(_floatsidf.o)
+ .debug_line    0x0000000000002cf2       0x62 ./lib/libe.a(_floatsisf.o)
+ .debug_line    0x0000000000002d54       0x61 ./lib/libe.a(_extendsfdf2.o)
+ .debug_line    0x0000000000002db5       0x61 ./lib/libe.a(_divsf3.o)
+ .debug_line    0x0000000000002e16       0x61 ./lib/libe.a(_nedf2.o)
+ .debug_line    0x0000000000002e77       0x61 ./lib/libe.a(_gedf2.o)
+ .debug_line    0x0000000000002ed8       0x61 ./lib/libe.a(_ltdf2.o)
+ .debug_line    0x0000000000002f39       0x61 ./lib/libe.a(_ledf2.o)
+ .debug_line    0x0000000000002f9a       0x63 ./lib/libe.a(_orderdf2.o)
+
+.debug_pubnames
+                0x0000000000000000     0x30b1
+ .debug_pubnames
+                0x0000000000000000       0x39 ././EPRCS.o
+ .debug_pubnames
+                0x0000000000000039       0x33 ././HAN13.o
+ .debug_pubnames
+                0x000000000000006c       0xad ././WPGHFNT.o
+ .debug_pubnames
+                0x0000000000000119       0x3a ././GRAPHIC.o
+ .debug_pubnames
+                0x0000000000000153       0x2e ././RefTable.o
+ .debug_pubnames
+                0x0000000000000181       0xdf ././main.o
+ .debug_pubnames
+                0x0000000000000260       0xeb ././sfont_t.o
+ .debug_pubnames
+                0x000000000000034b     0x1e6f ././btlib/bt_driver/asmutil.o
+ .debug_pubnames
+                0x00000000000021ba      0x357 ././btlib/bt_driver/prtutil.o
+ .debug_pubnames
+                0x0000000000002511       0x1e ././btlib/bt_driver/prtfont.o
+ .debug_pubnames
+                0x000000000000252f      0x1c2 ././btlib/bt_driver/sfont.o
+ .debug_pubnames
+                0x00000000000026f1       0x79 ././btlib/lib/libc.o
+ .debug_pubnames
+                0x000000000000276a       0xfc ././btlib/lib/rtclib.o
+ .debug_pubnames
+                0x0000000000002866       0x8c ././btlib/lib/beeplib.o
+ .debug_pubnames
+                0x00000000000028f2       0xd8 ././btlib/lib/timerlib.o
+ .debug_pubnames
+                0x00000000000029ca      0x122 ././btlib/lib/lcdlib.o
+ .debug_pubnames
+                0x0000000000002aec       0xc7 ././btlib/lib/commlib.o
+ .debug_pubnames
+                0x0000000000002bb3      0x13c ././btlib/lib/keylib.o
+ .debug_pubnames
+                0x0000000000002cef       0x4a ././btlib/lib/sysinfo.o
+ .debug_pubnames
+                0x0000000000002d39       0x27 ././btlib/lib/utillib.o
+ .debug_pubnames
+                0x0000000000002d60       0x27 ././btlib/lib/frmwri.o
+ .debug_pubnames
+                0x0000000000002d87       0x58 ././btlib/lib/printf.o
+ .debug_pubnames
+                0x0000000000002ddf       0xef ././btlib/lib/msrlib.o
+ .debug_pubnames
+                0x0000000000002ece       0x1e ./lib/libc.a(strncpy.o)
+ .debug_pubnames
+                0x0000000000002eec       0x1b ./lib/libc.a(atoi.o)
+ .debug_pubnames
+                0x0000000000002f07       0x1f ./lib/libe.a(_divdf3.o)
+ .debug_pubnames
+                0x0000000000002f26       0x1f ./lib/libe.a(_muldf3.o)
+ .debug_pubnames
+                0x0000000000002f45       0x2c ./lib/libe.a(_adddf3.o)
+ .debug_pubnames
+                0x0000000000002f71       0x20 ./lib/libe.a(_fixdfsi.o)
+ .debug_pubnames
+                0x0000000000002f91       0x22 ./lib/libe.a(_floatsidf.o)
+ .debug_pubnames
+                0x0000000000002fb3       0x22 ./lib/libe.a(_floatsisf.o)
+ .debug_pubnames
+                0x0000000000002fd5       0x24 ./lib/libe.a(_extendsfdf2.o)
+ .debug_pubnames
+                0x0000000000002ff9       0x1f ./lib/libe.a(_divsf3.o)
+ .debug_pubnames
+                0x0000000000003018       0x1e ./lib/libe.a(_nedf2.o)
+ .debug_pubnames
+                0x0000000000003036       0x1e ./lib/libe.a(_gedf2.o)
+ .debug_pubnames
+                0x0000000000003054       0x1e ./lib/libe.a(_ltdf2.o)
+ .debug_pubnames
+                0x0000000000003072       0x1e ./lib/libe.a(_ledf2.o)
+ .debug_pubnames
+                0x0000000000003090       0x21 ./lib/libe.a(_orderdf2.o)
+
+.comment        0x0000000000000000      0xeba
+ .comment       0x0000000000000000       0x2b ././EPRCS.o
+ .comment       0x000000000000002b       0x2b ././HAN13.o
+ .comment       0x0000000000000056       0x2b ././WPGHFNT.o
+ .comment       0x0000000000000081       0x2b ././libc.o
+ .comment       0x00000000000000ac       0x2b ././GRAPHIC.o
+ .comment       0x00000000000000d7       0x2b ././RefTable.o
+ .comment       0x0000000000000102       0x2b ././main.o
+ .comment       0x000000000000012d       0x2b ././sfont_t.o
+ .comment       0x0000000000000158       0x2b ././LCDLIB.o
+ .comment       0x0000000000000183       0x2b ././btlib/bt_driver/asmutil.o
+ .comment       0x00000000000001ae       0x2b ././btlib/bt_driver/prtutil.o
+ .comment       0x00000000000001d9       0x2b ././btlib/bt_driver/prtfont.o
+ .comment       0x0000000000000204       0x2b ././btlib/bt_driver/sfont.o
+ .comment       0x000000000000022f       0x2b ././btlib/lib/libc.o
+ .comment       0x000000000000025a       0x2b ././btlib/lib/rtclib.o
+ .comment       0x0000000000000285       0x2b ././btlib/lib/beeplib.o
+ .comment       0x00000000000002b0       0x2b ././btlib/lib/timerlib.o
+ .comment       0x00000000000002db       0x2b ././btlib/lib/lcdlib.o
+ .comment       0x0000000000000306       0x2b ././btlib/lib/commlib.o
+ .comment       0x0000000000000331       0x2b ././btlib/lib/keylib.o
+ .comment       0x000000000000035c       0x2b ././btlib/lib/sysinfo.o
+ .comment       0x0000000000000387       0x2b ././btlib/lib/utillib.o
+ .comment       0x00000000000003b2       0x2b ././btlib/lib/frmwri.o
+ .comment       0x00000000000003dd       0x2b ././btlib/lib/printf.o
+ .comment       0x0000000000000408       0x2b ././btlib/lib/msrlib.o
+ .comment       0x0000000000000433       0x56 ./lib/libc.a(memset.o)
+ .comment       0x0000000000000489       0x56 ./lib/libc.a(strlen.o)
+ .comment       0x00000000000004df       0x7b ./lib/libc.a(strncpy.o)
+ .comment       0x000000000000055a       0x78 ./lib/libc.a(atoi.o)
+ .comment       0x00000000000005d2       0xc7 ./lib/libe.a(_divdf3.o)
+ .comment       0x0000000000000699       0xc7 ./lib/libe.a(_muldf3.o)
+ .comment       0x0000000000000760       0xc7 ./lib/libe.a(_adddf3.o)
+ .comment       0x0000000000000827       0xc8 ./lib/libe.a(_fixdfsi.o)
+ .comment       0x00000000000008ef       0xc8 ./lib/libe.a(_floatsidf.o)
+ .comment       0x00000000000009b7       0xc8 ./lib/libe.a(_floatsisf.o)
+ .comment       0x0000000000000a7f       0xc7 ./lib/libe.a(_extendsfdf2.o)
+ .comment       0x0000000000000b46       0xc7 ./lib/libe.a(_divsf3.o)
+ .comment       0x0000000000000c0d       0x79 ./lib/libe.a(_nedf2.o)
+ .comment       0x0000000000000c86       0x79 ./lib/libe.a(_gedf2.o)
+ .comment       0x0000000000000cff       0x79 ./lib/libe.a(_ltdf2.o)
+ .comment       0x0000000000000d78       0x79 ./lib/libe.a(_ledf2.o)
+ .comment       0x0000000000000df1       0xc9 ./lib/libe.a(_orderdf2.o)
+
+.debug_frame    0x0000000000000000     0x1f0c
+ .debug_frame   0x0000000000000000       0x6c ././WPGHFNT.o
+ .debug_frame   0x000000000000006c       0x70 ././main.o
+ .debug_frame   0x00000000000000dc       0xa4 ././sfont_t.o
+ .debug_frame   0x0000000000000180      0xe60 ././btlib/bt_driver/asmutil.o
+ .debug_frame   0x0000000000000fe0      0x234 ././btlib/bt_driver/prtutil.o
+ .debug_frame   0x0000000000001214      0x2b4 ././btlib/bt_driver/sfont.o
+ .debug_frame   0x00000000000014c8       0xb8 ././btlib/lib/libc.o
+ .debug_frame   0x0000000000001580       0xd4 ././btlib/lib/rtclib.o
+ .debug_frame   0x0000000000001654       0x78 ././btlib/lib/beeplib.o
+ .debug_frame   0x00000000000016cc       0xc0 ././btlib/lib/timerlib.o
+ .debug_frame   0x000000000000178c      0x148 ././btlib/lib/lcdlib.o
+ .debug_frame   0x00000000000018d4       0xcc ././btlib/lib/commlib.o
+ .debug_frame   0x00000000000019a0      0x154 ././btlib/lib/keylib.o
+ .debug_frame   0x0000000000001af4       0x38 ././btlib/lib/sysinfo.o
+ .debug_frame   0x0000000000001b2c       0x24 ././btlib/lib/utillib.o
+ .debug_frame   0x0000000000001b50       0x40 ././btlib/lib/frmwri.o
+ .debug_frame   0x0000000000001b90       0x80 ././btlib/lib/printf.o
+ .debug_frame   0x0000000000001c10       0xe4 ././btlib/lib/msrlib.o
+ .debug_frame   0x0000000000001cf4       0x20 ./lib/libc.a(strncpy.o)
+ .debug_frame   0x0000000000001d14       0x28 ./lib/libc.a(atoi.o)
+ .debug_frame   0x0000000000001d3c       0x20 ./lib/libe.a(_divdf3.o)
+ .debug_frame   0x0000000000001d5c       0x30 ./lib/libe.a(_muldf3.o)
+ .debug_frame   0x0000000000001d8c       0x40 ./lib/libe.a(_adddf3.o)
+ .debug_frame   0x0000000000001dcc       0x20 ./lib/libe.a(_fixdfsi.o)
+ .debug_frame   0x0000000000001dec       0x20 ./lib/libe.a(_floatsidf.o)
+ .debug_frame   0x0000000000001e0c       0x20 ./lib/libe.a(_floatsisf.o)
+ .debug_frame   0x0000000000001e2c       0x20 ./lib/libe.a(_extendsfdf2.o)
+ .debug_frame   0x0000000000001e4c       0x20 ./lib/libe.a(_divsf3.o)
+ .debug_frame   0x0000000000001e6c       0x20 ./lib/libe.a(_nedf2.o)
+ .debug_frame   0x0000000000001e8c       0x20 ./lib/libe.a(_gedf2.o)
+ .debug_frame   0x0000000000001eac       0x20 ./lib/libe.a(_ltdf2.o)
+ .debug_frame   0x0000000000001ecc       0x20 ./lib/libe.a(_ledf2.o)
+ .debug_frame   0x0000000000001eec       0x20 ./lib/libe.a(_orderdf2.o)
+
+.debug_aranges  0x0000000000000000      0xb18
+ .debug_aranges
+                0x0000000000000000       0x20 ././WPGHFNT.o
+ .debug_aranges
+                0x0000000000000020       0x20 ././main.o
+ .debug_aranges
+                0x0000000000000040       0x20 ././sfont_t.o
+ .debug_aranges
+                0x0000000000000060      0x5d8 ././btlib/bt_driver/asmutil.o
+ .debug_aranges
+                0x0000000000000638      0x100 ././btlib/bt_driver/prtutil.o
+ .debug_aranges
+                0x0000000000000738       0x20 ././btlib/bt_driver/sfont.o
+ .debug_aranges
+                0x0000000000000758       0x20 ././btlib/lib/libc.o
+ .debug_aranges
+                0x0000000000000778       0x20 ././btlib/lib/rtclib.o
+ .debug_aranges
+                0x0000000000000798       0x20 ././btlib/lib/beeplib.o
+ .debug_aranges
+                0x00000000000007b8       0x20 ././btlib/lib/timerlib.o
+ .debug_aranges
+                0x00000000000007d8       0x20 ././btlib/lib/lcdlib.o
+ .debug_aranges
+                0x00000000000007f8       0x20 ././btlib/lib/commlib.o
+ .debug_aranges
+                0x0000000000000818       0x20 ././btlib/lib/keylib.o
+ .debug_aranges
+                0x0000000000000838       0x20 ././btlib/lib/sysinfo.o
+ .debug_aranges
+                0x0000000000000858       0x20 ././btlib/lib/utillib.o
+ .debug_aranges
+                0x0000000000000878       0x20 ././btlib/lib/frmwri.o
+ .debug_aranges
+                0x0000000000000898       0x20 ././btlib/lib/printf.o
+ .debug_aranges
+                0x00000000000008b8       0x20 ././btlib/lib/msrlib.o
+ .debug_aranges
+                0x00000000000008d8       0x20 ./lib/libc.a(memcpy.o)
+ .debug_aranges
+                0x00000000000008f8       0x20 ./lib/libc.a(memset.o)
+ .debug_aranges
+                0x0000000000000918       0x20 ./lib/libc.a(strlen.o)
+ .debug_aranges
+                0x0000000000000938       0x20 ./lib/libc.a(strncpy.o)
+ .debug_aranges
+                0x0000000000000958       0x20 ./lib/libc.a(atoi.o)
+ .debug_aranges
+                0x0000000000000978       0x20 ./lib/libe.a(_divdf3.o)
+ .debug_aranges
+                0x0000000000000998       0x20 ./lib/libe.a(_muldf3.o)
+ .debug_aranges
+                0x00000000000009b8       0x20 ./lib/libe.a(_adddf3.o)
+ .debug_aranges
+                0x00000000000009d8       0x20 ./lib/libe.a(_fixdfsi.o)
+ .debug_aranges
+                0x00000000000009f8       0x20 ./lib/libe.a(_floatsidf.o)
+ .debug_aranges
+                0x0000000000000a18       0x20 ./lib/libe.a(_floatsisf.o)
+ .debug_aranges
+                0x0000000000000a38       0x20 ./lib/libe.a(_extendsfdf2.o)
+ .debug_aranges
+                0x0000000000000a58       0x20 ./lib/libe.a(_divsf3.o)
+ .debug_aranges
+                0x0000000000000a78       0x20 ./lib/libe.a(_nedf2.o)
+ .debug_aranges
+                0x0000000000000a98       0x20 ./lib/libe.a(_gedf2.o)
+ .debug_aranges
+                0x0000000000000ab8       0x20 ./lib/libe.a(_ltdf2.o)
+ .debug_aranges
+                0x0000000000000ad8       0x20 ./lib/libe.a(_ledf2.o)
+ .debug_aranges
+                0x0000000000000af8       0x20 ./lib/libe.a(_orderdf2.o)
+
+.debug_str      0x0000000000000000      0x4cb
+ .debug_str     0x0000000000000000       0x19 ././WPGHFNT.o
+ .debug_str     0x0000000000000019       0x12 ././main.o
+ .debug_str     0x000000000000002b       0x12 ././sfont_t.o
+ .debug_str     0x000000000000003d       0x75 ././btlib/bt_driver/asmutil.o
+ .debug_str     0x00000000000000b2       0x1c ././btlib/bt_driver/prtutil.o
+ .debug_str     0x00000000000000ce       0xb7 ././btlib/bt_driver/sfont.o
+ .debug_str     0x0000000000000185       0x12 ././btlib/lib/libc.o
+ .debug_str     0x0000000000000197       0x39 ././btlib/lib/rtclib.o
+ .debug_str     0x00000000000001d0       0x12 ././btlib/lib/beeplib.o
+ .debug_str     0x00000000000001e2       0x1f ././btlib/lib/timerlib.o
+ .debug_str     0x0000000000000201       0x20 ././btlib/lib/lcdlib.o
+ .debug_str     0x0000000000000221       0x1a ././btlib/lib/commlib.o
+ .debug_str     0x000000000000023b       0x6c ././btlib/lib/keylib.o
+ .debug_str     0x00000000000002a7       0x12 ././btlib/lib/utillib.o
+ .debug_str     0x00000000000002b9       0x39 ././btlib/lib/frmwri.o
+ .debug_str     0x00000000000002f2       0x12 ././btlib/lib/printf.o
+ .debug_str     0x0000000000000304       0x40 ././btlib/lib/msrlib.o
+ .debug_str     0x0000000000000344       0x73 ./lib/libc.a(strncpy.o)
+ .debug_str     0x00000000000003b7       0x48 ./lib/libc.a(atoi.o)
+                                         0x6d (size before relaxing)
+ .debug_str     0x00000000000003ff       0x4d ./lib/libe.a(_divdf3.o)
+                                         0x72 (size before relaxing)
+ .debug_str     0x000000000000044c        0x9 ./lib/libe.a(_muldf3.o)
+                                         0x72 (size before relaxing)
+ .debug_str     0x0000000000000455       0x12 ./lib/libe.a(_adddf3.o)
+                                         0x7b (size before relaxing)
+ .debug_str     0x0000000000000467        0xa ./lib/libe.a(_fixdfsi.o)
+                                         0x73 (size before relaxing)
+ .debug_str     0x0000000000000471        0xc ./lib/libe.a(_floatsidf.o)
+                                         0x75 (size before relaxing)
+ .debug_str     0x000000000000047d        0xc ./lib/libe.a(_floatsisf.o)
+                                         0x75 (size before relaxing)
+ .debug_str     0x0000000000000489        0xe ./lib/libe.a(_extendsfdf2.o)
+                                         0x77 (size before relaxing)
+ .debug_str     0x0000000000000497        0x9 ./lib/libe.a(_divsf3.o)
+                                         0x72 (size before relaxing)
+ .debug_str     0x00000000000004a0       0x13 ./lib/libe.a(_nedf2.o)
+                                         0x7c (size before relaxing)
+ .debug_str     0x00000000000004b3        0x8 ./lib/libe.a(_gedf2.o)
+                                         0x7c (size before relaxing)
+ .debug_str     0x00000000000004bb        0x8 ./lib/libe.a(_ltdf2.o)
+                                         0x7c (size before relaxing)
+ .debug_str     0x00000000000004c3        0x8 ./lib/libe.a(_ledf2.o)
+                                         0x7c (size before relaxing)
+ .debug_str     0x00000000000004cb        0x0 ./lib/libe.a(_orderdf2.o)
+                                         0x74 (size before relaxing)
+
+.stab           0x0000000000000000    0x1cbcc
+ .stab          0x0000000000000000     0x10bc ././btlib/bt_driver/cstartup.o
+ .stab          0x00000000000010bc    0x1bb10 ././btlib/bt_driver/btutils.o
+                                      0x1bb1c (size before relaxing)
+
+.stabstr        0x0000000000000000      0x7cf
+ .stabstr       0x0000000000000000      0x7cf ././btlib/bt_driver/cstartup.o
